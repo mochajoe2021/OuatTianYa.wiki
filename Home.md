@@ -80,6 +80,5 @@ for her.
 简称 <br/>
 **&ensp; &ensp; OuatTianya**
 
-[为你喜欢的作者和文章制作可离线阅读的html](https://github.com/mochajoe2021/OuatTianYa/wiki/Author&Reader)
 
 
